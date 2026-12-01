@@ -1,0 +1,55 @@
+.settings-page{max-width:960px;margin:0 auto}
+.settings-page h1,.settings-page h2,.settings-page h3{margin-top:0;margin-bottom:.35rem}
+.settings-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;position:sticky;top:0;z-index:2;padding:8px 0;background:var(--bg)}
+.settings-tabs button{font-size:.84rem;padding:.5rem .2rem;min-width:0;white-space:normal}
+.settings-tabs button.active,.selected-style{border-color:var(--accent)!important;color:var(--accent)!important;background:color-mix(in srgb,var(--accent),var(--card) 90%)}
+.settings-page .field{display:grid;gap:.35rem;margin:0}
+.settings-page .field>span{font-size:.85rem;font-weight:600;color:var(--muted)}
+.settings-page textarea,.settings-page input:not([type=checkbox]):not([type=color]),.settings-page select{max-width:100%;width:100%;min-width:0}
+.settings-page textarea{min-height:88px;resize:vertical}
+.settings-page hr{border:0;border-top:1px solid var(--border);margin:.8rem 0}
+.settings-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.settings-controls{flex-wrap:wrap}
+.settings-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.settings-days label{border:1px solid var(--border);border-radius:8px;padding:8px 0;display:grid;justify-items:center;gap:3px;font-size:.75rem}
+.settings-priorities{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px}
+.settings-priorities>label{border:1px solid var(--border);padding:10px;border-radius:10px;display:flex;gap:8px;align-items:center;font-size:.86rem}
+.settings-shortcuts,.settings-styles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.settings-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:9px}
+.axiom-theme{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:calc(var(--radius)*.75);padding:8px;text-align:left;min-height:94px;display:flex;flex-direction:column;gap:6px}
+.axiom-theme.active{outline:2px solid var(--accent);outline-offset:1px}
+.axiom-theme strong{font-size:.85rem}
+.axiom-theme small{color:var(--accent);font-size:.7rem}
+.theme-mini{height:48px;width:100%;display:grid;grid-template-columns:22% 1fr;grid-template-rows:11px 1fr;gap:4px;padding:5px;border-radius:7px;background:var(--preview-bg);overflow:hidden}
+.theme-mini i{grid-row:1/3;background:var(--preview-card);border-radius:3px}
+.theme-mini b{position:relative;background:var(--preview-card);border-radius:3px}
+.theme-mini b:before{content:"";position:absolute;background:var(--preview-text);width:36%;height:3px;border-radius:3px;left:5px;top:4px}
+.theme-mini em{position:relative;background:var(--preview-card);border-radius:3px}
+.theme-mini em:before{content:"";position:absolute;left:5px;top:5px;width:48%;height:3px;background:var(--preview-muted);border-radius:3px}
+.theme-mini em:after{content:"";position:absolute;left:5px;bottom:5px;width:65%;height:4px;background:var(--preview-accent);border-radius:3px}
+.settings-colors{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:7px}
+.settings-color{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.8rem;border:1px solid var(--border);border-radius:10px;padding:6px 9px;min-height:46px}
+.settings-color input{appearance:none;-webkit-appearance:none;padding:0;width:38px;height:34px;border:0;border-radius:8px;background:transparent;flex:0 0 auto}
+.settings-color input::-webkit-color-swatch-wrapper{padding:1px}
+.settings-color input::-webkit-color-swatch,.settings-color input::-moz-color-swatch{border:1px solid var(--border);border-radius:6px}
+.settings-curriculum{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.settings-page details{padding:12px;border:1px solid var(--border);border-radius:var(--radius)}
+.settings-page details[open] summary{margin-bottom:14px}
+.settings-page summary{cursor:pointer;font-weight:600;min-height:30px;line-height:30px}
+.settings-storage{display:grid;gap:6px}
+.settings-storage progress{width:100%;height:10px;accent-color:var(--progress)}
+html[data-interface-style="Minimalist academic"] .card{box-shadow:none;border-radius:5px}
+html[data-interface-style="Traditional textbook"] main h1,html[data-interface-style="Traditional textbook"] main h2,html[data-interface-style="Traditional textbook"] main p{font-family:Georgia,serif;line-height:1.55}
+html[data-interface-style="Traditional textbook"] .card{box-shadow:none}
+html[data-interface-style="Distraction-free study mode"] .card{box-shadow:none;border-color:transparent;border-radius:8px}
+html[data-interface-style="Distraction-free study mode"] main{max-width:760px;margin-inline:auto}
+html[data-interface-style="Distraction-free study mode"] .session-hero{background:transparent!important}
+@media(max-width:520px){.settings-two{gap:8px}.settings-page .settings-shortcuts,.settings-page .settings-styles{grid-template-columns:repeat(2,minmax(0,1fr))}.settings-page .settings-themes{grid-template-columns:repeat(2,minmax(0,1fr))}.settings-page .settings-colors{grid-template-columns:repeat(2,minmax(0,1fr))}.settings-tabs button{font-size:.78rem;min-height:44px}}
+@media(max-width:340px){.settings-color{align-items:flex-start;flex-direction:column}.settings-two{grid-template-columns:1fr}}
+button.primary,.primary{color:var(--button-text,var(--bg))!important}
+.settings-tabs button.active,.selected-style{background:color-mix(in srgb,var(--accent) 12%,var(--card))!important}
+html[data-interface-style="Compact checklist"] .card{padding:calc(10px * var(--density))!important}
+html:not([data-interface-style]) *,html[data-interface-style] *{transition-duration:calc(var(--motion) * .18s)!important}
+@media(prefers-reduced-motion:reduce){html *{transition-duration:0s!important;animation: none!important}}
+html[data-motion="off"]{scroll-behavior:auto!important}
+html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="off"] *::after{animation:none!important;transition:none!important}
